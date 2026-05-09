@@ -1,0 +1,26 @@
+# Smart CLI Assistant Configuration
+app:
+  name: "Smart CLI Assistant"
+  version: "1.0.0"
+
+llm:
+  model: "gpt-5.4-nano"
+  temperature: 0.7
+  max_completion_okens: 1024
+  
+memory:
+  keep_recent_messages: 6
+  max_context_tokens: 4000
+  
+security:
+  enable_input_filter: true
+  enable_output_filter: true
+  max_input_length: 2000
+  
+storage:
+  notes_file: "data/notes.json"
+  reminders_file: "data/reminders.json"
+  
+logging:
+  log_file: "logs/app.log"
+  level: "INFO"
